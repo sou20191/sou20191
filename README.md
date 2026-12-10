@@ -9,7 +9,7 @@ Apex, LWC, integrations and AI — I build the CRM tools sales teams actually op
 
 <img src="https://img.shields.io/badge/Salesforce-12%20years-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" />
 <img src="https://img.shields.io/badge/Pune,%20India-0f3352?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Salesforce%20Technical%20Lead-2f7fd0?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Salesforce%20Project%20Manager-2f7fd0?style=for-the-badge" />
 
 <br/>
 
