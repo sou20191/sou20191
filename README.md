@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./banner.svg" alt="Sourabh Kumar Singh — Salesforce Technical Lead" width="100%" />
+<img src="./banner.svg" alt="Sourabh Kumar Singh — Salesforce Project Manager" width="100%" />
 
 <br/><br/>
 
