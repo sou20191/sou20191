@@ -4,7 +4,7 @@
 
 <br/><br/>
 
-**Salesforce Technical Lead · 12 years on the platform**<br/>
+**Salesforce Project Manager · 12 years on the platform**<br/>
 Apex, LWC, integrations and AI — I build the CRM tools sales teams actually open every day.
 
 <img src="https://img.shields.io/badge/Salesforce-12%20years-00A1E0?style=for-the-badge&logo=salesforce&logoColor=white" />
